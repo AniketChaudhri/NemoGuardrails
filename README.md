@@ -1,0 +1,1 @@
+Repo for learning Nemo GuardRails. Code is entirely taken from Udemy course.
